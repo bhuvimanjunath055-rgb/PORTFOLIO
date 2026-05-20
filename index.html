@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhuvaneshwari M | Premium Software Engineer & AI Developer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Bhuvaneshwari M, MCA Student, Software Developer, and UI/UX Enthusiast. Exploring AI, NLP, RAG, and Web Development.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Premium Loading Animation -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span>B</span>
+                <div class="loader-ring"></div>
+            </div>
+            <h3 class="loader-text">Bhuvaneshwari M</h3>
+            <p class="loader-sub">Crafting Digital Excellence...</p>
+        </div>
+    </div>
+
+    <!-- Interactive Cursor Follower -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+    <div class="cursor-dot" id="cursor-dot"></div>
+
+    <!-- Background Layer (Gradients & Blobs) -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+    </div>
+
+    <!-- Sticky Glass Navbar -->
+    <header class="navbar-container" id="navbar">
+        <div class="navbar-wrapper">
+            <a href="#home" class="logo">
+                <span class="logo-text">Bhuvaneshwari</span>
+                <span class="logo-dot">.</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <div class="navbar-socials">
+                    <a href="https://www.linkedin.com/in/bhuvaneshwari-m-77b16b311" target="_blank" class="social-icon" aria-label="LinkedIn" title="Connect on LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                    </a>
+                    <a href="https://github.com/bhuvimanjunath055-rgb" target="_blank" class="social-icon" aria-label="GitHub" title="Explore code on GitHub">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                    </a>
+
+
+                </div>
+                <a href="#contact" class="nav-btn-cta">Let's Talk</a>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                    <i data-lucide="menu" class="menu-icon-open"></i>
+                    <i data-lucide="x" class="menu-icon-close hidden"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu Panel -->
+    <div class="mobile-nav" id="mobile-nav">
+        <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
+        <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+        <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+        <a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a>
+        <a href="#experience" class="mobile-nav-link" data-section="experience">Experience</a>
+        <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+        <a href="#contact" class="mobile-nav-cta">Let's Talk</a>
+    </div>
+
+    <!-- Main Container -->
+    <main class="main-content">
+
+        <!-- HERO SECTION -->
+        <section id="home" class="hero-section scroll-spy-section">
+            <div class="container hero-container">
+                <div class="hero-grid">
+                    
+                    <!-- Left: Hero Text -->
+                    <div class="hero-text-content">
+                        <span class="badge-hero">
+                            <span class="pulse-indicator"></span> Available for Opportunities
+                        </span>
+                        <h1 class="hero-title">
+                            Hi, I am <span class="gradient-text">Bhuvaneshwari M</span>
+                        </h1>
+                        <h2 class="hero-subtitle">
+                            <span class="typewriter" id="typewriter-text" data-words='["MCA Student", "Software Developer", "UI/UX Enthusiast", "AI & NLP Builder"]'></span>
+                            <span class="cursor-blink">|</span>
+                        </h2>
+                        <p class="hero-description">
+                            I design and develop premium full-stack products, specialized in AI integration, NLP summarization, Retrieval-Augmented Generation (RAG) workflows, and modern web architectures.
+                        </p>
+                        
+                        <!-- CTA Buttons -->
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary">
+                                <span>View Projects</span>
+                                <i data-lucide="arrow-up-right"></i>
+                            </a>
+                            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                            <button id="download-resume-btn" class="btn btn-tertiary">
+                                <i data-lucide="download"></i>
+                                <span>Get Resume</span>
+                            </button>
+                        </div>
+
+                        <!-- Social Icons -->
+                        <div class="hero-socials">
+                            <a href="https://www.linkedin.com/in/bhuvaneshwari-m-77b16b311" target="_blank" class="social-icon" aria-label="LinkedIn" title="Connect on LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                            </a>
+                            <a href="https://github.com/bhuvimanjunath055-rgb" target="_blank" class="social-icon" aria-label="GitHub" title="Explore code on GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                            </a>
+
+
+                        </div>
+                    </div>
+
+                    <!-- Right: Hero Image (Dynamic upload) -->
+                    <div class="hero-image-content">
+                        <div class="image-frame-container" id="profile-container">
+                            <div class="glowing-border"></div>
+                            <div class="profile-image-wrapper">
+                                <img src="" alt="Bhuvaneshwari M" class="profile-img placeholder-active" id="profile-img">
+                                <div class="profile-avatar-placeholder" id="profile-avatar-placeholder">
+                                    <svg viewBox="0 0 24 24" width="80" height="80" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                        <circle cx="12" cy="7" r="4"></circle>
+                                    </svg>
+                                </div>
+                                <div class="upload-overlay">
+                                    <i data-lucide="camera" class="camera-icon"></i>
+                                    <span>Upload Photo</span>
+                                </div>
+                            </div>
+                            <input type="file" id="profile-upload" accept="image/*" class="hidden-file-input">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="scroll-down-indicator">
+                <span class="mouse-scroll">
+                    <span class="wheel"></span>
+                </span>
+                <span class="scroll-arrow"></span>
+            </div>
+        </section>
+
+        <!-- ABOUT ME SECTION -->
+        <section id="about" class="about-section scroll-spy-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Discovery</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <!-- About Main Card -->
+                    <div class="glass-card about-card-main tilt-target">
+                        <div class="card-icon-header">
+                            <i data-lucide="user" class="accent-icon"></i>
+                        </div>
+                        <h3>Professional Overview</h3>
+                        <p class="about-intro">
+                            Passionate **MCA student** interested in Software Development, Artificial Intelligence, Generative AI, NLP, RAG systems, UI/UX design, and modern web technologies.
+                        </p>
+                        <p>
+                            Currently studying at **Nagarjuna College of Engineering and Technology**, I bridge the gap between engineering robustness and cutting-edge artificial intelligence. I enjoy creating responsive layouts, configuring language models, developing robust API endpoints, and implementing semantic searches that make data highly accessible.
+                        </p>
+                        <div class="about-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Location</span>
+                                <span class="detail-val">Bengaluru, India</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Status</span>
+                                <span class="detail-val">MCA Scholar & Intern</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Focus Areas</span>
+                                <span class="detail-val">NLP, Generative AI, Full-Stack Dev</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Side Cards -->
+                    <div class="about-side-grid">
+                        <div class="glass-card about-card-sub tilt-target">
+                            <div class="icon-title-group">
+                                <i data-lucide="cpu" class="accent-icon"></i>
+                                <h4>AI & NLP Enthusiast</h4>
+                            </div>
+                            <p>Deeply invested in NLP summarizers, Generative AI APIs (Groq, LLaMA), LangChain integrations, FAISS embeddings, and Retrieval Augmented Generation (RAG) structures.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section id="skills" class="skills-section scroll-spy-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Excellence</span>
+                    <h2 class="section-title">Technical Expertise</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    
+                    <!-- Left: Tech Skills Card -->
+                    <div class="glass-card skills-card-main">
+                        <h3 class="skills-card-title">
+                            <i data-lucide="code-2"></i> Technical Core
+                        </h3>
+                        <div class="skills-list">
+                            <!-- Skill 1 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python & Streamlit</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="90%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 2 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">LangChain & FAISS (RAG)</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 3 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Hugging Face & Groq API</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 4 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Generative AI & NLP</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="80%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 5 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML, CSS & JavaScript</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="85%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 6 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">PHP & Web Development</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="75%"></div>
+                                </div>
+                            </div>
+                            <!-- Skill 7 -->
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">QGIS & Geographic Data Map</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 0%" data-width="70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Soft Skills & Tags -->
+                    <div class="skills-right-col">
+                        
+                        <!-- Soft Skills Card -->
+                        <div class="glass-card skills-card-sub tilt-target">
+                            <h3 class="skills-card-title">
+                                <i data-lucide="users"></i> Soft Skills
+                            </h3>
+                            <div class="skills-list">
+                                <!-- Soft Skill 1 -->
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Communication</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-width="95%"></div>
+                                    </div>
+                                </div>
+                                <!-- Soft Skill 2 -->
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Teamwork</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-width="90%"></div>
+                                    </div>
+                                </div>
+                                <!-- Soft Skill 3 -->
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span class="skill-name">Time Management</span>
+                                        <span class="skill-percentage">88%</span>
+                                    </div>
+                                    <div class="skill-progress-bg">
+                                        <div class="skill-progress-bar" style="width: 0%" data-width="88%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pill Grid -->
+                        <div class="glass-card skills-card-sub tilt-target">
+                            <h3 class="skills-card-title">
+                                <i data-lucide="braces"></i> Core Tools & APIs
+                            </h3>
+                            <div class="tools-pill-container">
+                                <span class="tool-pill">Python</span>
+                                <span class="tool-pill">Streamlit</span>
+                                <span class="tool-pill">LangChain</span>
+                                <span class="tool-pill">FAISS</span>
+                                <span class="tool-pill">Hugging Face</span>
+                                <span class="tool-pill">Groq API</span>
+                                <span class="tool-pill">Generative AI</span>
+                                <span class="tool-pill">NLP</span>
+                                <span class="tool-pill">RAG Architecture</span>
+                                <span class="tool-pill">HTML5</span>
+                                <span class="tool-pill">CSS3</span>
+                                <span class="tool-pill">PHP</span>
+                                <span class="tool-pill">QGIS</span>
+                                <span class="tool-pill">API Integration</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="projects-section scroll-spy-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Creations</span>
+                    <h2 class="section-title">Selected Projects</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- HIGHLIGHTED PROJECT: CROP GUARD -->
+                <div class="highlighted-project-container">
+                    <div class="glass-card highlighted-project-card">
+                        <div class="highlighted-header">
+                            <span class="badge-featured">
+                                <i data-lucide="star"></i> Highlighted System
+                            </span>
+                            <span class="tag-primary">AI + Hardware CAD</span>
+                        </div>
+                        
+                        <div class="highlight-grid">
+                            <!-- Left: Details -->
+                            <div class="highlight-details">
+                                <h3 class="highlight-title">Crop Guard – 3D Agricultural Rover</h3>
+                                <p class="highlight-description">
+                                    AI-powered smart agricultural rover designed using 3D modeling and Tkinter CAD for crop disease detection and smart farming solutions. Integrates real-time detection neural networks with mechanical coordinates to target anomaly patches efficiently.
+                                </p>
+                                <div class="highlight-tags">
+                                    <span class="highlight-tag">Tkinter CAD</span>
+                                    <span class="highlight-tag">3D Modelling</span>
+                                    <span class="highlight-tag">Python AI</span>
+                                    <span class="highlight-tag">Disease Detection</span>
+                                    <span class="highlight-tag">Smart Farming</span>
+                                </div>
+                                <div class="highlight-actions">
+                                    <button class="btn btn-primary" id="rover-scan-btn">
+                                        <i data-lucide="zap"></i>
+                                        <span>Trigger AI Telemetry</span>
+                                    </button>
+                                    <button class="btn btn-secondary" id="rover-reset-btn">Reset Grid</button>
+                                </div>
+                            </div>
+
+                            <!-- Right: Telemetry Panel (Dribbble Showcase style) -->
+                            <div class="highlight-telemetry-panel">
+                                <div class="telemetry-inner-wrapper">
+                                    <div class="telemetry-screen-header">
+                                        <div class="status-indicator">
+                                            <span class="pulse-dot green" id="telemetry-pulse"></span>
+                                            <span id="telemetry-status-text">ROVER ACTIVE</span>
+                                        </div>
+                                        <div class="sys-battery">
+                                            <i data-lucide="battery" class="battery-icon"></i>
+                                            <span id="battery-value">87%</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Grid Screen -->
+                                    <div class="telemetry-grid-screen" id="telemetry-screen">
+                                        <div class="grid-overlay"></div>
+                                        <div class="scanning-beam" id="scanning-beam"></div>
+                                        <div class="target-marker" id="target-marker">
+                                            <div class="marker-box"></div>
+                                            <span class="marker-label">BLIGHT DETECTED</span>
+                                        </div>
+                                        <div class="screen-grid-pattern"></div>
+                                        <div class="telemetry-stats">
+                                            <div class="stat-box">
+                                                <span class="stat-lbl">SPEED</span>
+                                                <span class="stat-val" id="telemetry-speed">1.2 m/s</span>
+                                            </div>
+                                            <div class="stat-box">
+                                                <span class="stat-lbl">GRID</span>
+                                                <span class="stat-val" id="telemetry-grid">B-14</span>
+                                            </div>
+                                            <div class="stat-box">
+                                                <span class="stat-lbl">TEMP</span>
+                                                <span class="stat-val">32°C</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Console Log -->
+                                    <div class="telemetry-console">
+                                        <div class="console-log-wrapper" id="console-logs">
+                                            <div class="log-line text-info">[SYSTEM] Initializing CropGuard CAD Telemetry...</div>
+                                            <div class="log-line text-success">[OK] Core motors active. Battery 87%</div>
+                                            <div class="log-line text-info">[INFO] 3D LiDAR initialized. Semantic map synced.</div>
+                                            <div class="log-line">[INFO] Scanning farm coordinate vectors...</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT CARDS GRID -->
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="glass-card project-card tilt-target" id="proj-card-1">
+                        <div class="project-img-container">
+                            <img src="" alt="NCET_AI_BOT_HF" class="project-img placeholder-active" id="project-img-1">
+                            <div class="project-img-placeholder" id="project-img-placeholder-1">
+                                <i data-lucide="sparkles"></i>
+                            </div>
+                            <div class="card-upload-overlay" onclick="triggerProjectUpload(1)">
+                                <i data-lucide="edit-3"></i>
+                                <span>Change Image</span>
+                            </div>
+                            <input type="file" id="project-upload-1" accept="image/*" class="hidden-file-input" onchange="handleProjectUpload(event, 1)">
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title">NCET_AI_BOT_HF</h4>
+                            <p class="project-desc">AI Text Summarizer using Python, Streamlit, and Hugging Face Transformers. Supports multiple summarization algorithms and length metrics.</p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Streamlit</span>
+                                <span class="tag">Hugging Face</span>
+                                <span class="tag">NLP</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link-btn primary" aria-label="GitHub" title="View on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="glass-card project-card tilt-target" id="proj-card-2">
+                        <div class="project-img-container">
+                            <img src="" alt="NCET_GenAI_BOT" class="project-img placeholder-active" id="project-img-2">
+                            <div class="project-img-placeholder" id="project-img-placeholder-2">
+                                <i data-lucide="message-square"></i>
+                            </div>
+                            <div class="card-upload-overlay" onclick="triggerProjectUpload(2)">
+                                <i data-lucide="edit-3"></i>
+                                <span>Change Image</span>
+                            </div>
+                            <input type="file" id="project-upload-2" accept="image/*" class="hidden-file-input" onchange="handleProjectUpload(event, 2)">
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title">NCET_GenAI_BOT</h4>
+                            <p class="project-desc">AI Content Generator using Python, Streamlit, and Groq API. Integrating LLaMA models for marketing copywriting and flexible document downloading.</p>
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">Groq API</span>
+                                <span class="tag">LLaMA</span>
+                                <span class="tag">Content Gen</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link-btn primary" aria-label="GitHub" title="View on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="glass-card project-card tilt-target" id="proj-card-3">
+                        <div class="project-img-container">
+                            <img src="" alt="NCET_RAG_MODEL" class="project-img placeholder-active" id="project-img-3">
+                            <div class="project-img-placeholder" id="project-img-placeholder-3">
+                                <i data-lucide="file-text"></i>
+                            </div>
+                            <div class="card-upload-overlay" onclick="triggerProjectUpload(3)">
+                                <i data-lucide="edit-3"></i>
+                                <span>Change Image</span>
+                            </div>
+                            <input type="file" id="project-upload-3" accept="image/*" class="hidden-file-input" onchange="handleProjectUpload(event, 3)">
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title">NCET_RAG_MODEL</h4>
+                            <p class="project-desc">Document-based AI Q&A system using LangChain, FAISS and LLM APIs. Supports multi-PDF uploads and retrieval augmented generation queries.</p>
+                            <div class="project-tags">
+                                <span class="tag">LangChain</span>
+                                <span class="tag">FAISS</span>
+                                <span class="tag">RAG Pipeline</span>
+                                <span class="tag">PDF Vector</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link-btn primary" aria-label="GitHub" title="View on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="glass-card project-card tilt-target" id="proj-card-4">
+                        <div class="project-img-container">
+                            <img src="" alt="NCET_WEB_RAG" class="project-img placeholder-active" id="project-img-4">
+                            <div class="project-img-placeholder" id="project-img-placeholder-4">
+                                <i data-lucide="globe"></i>
+                            </div>
+                            <div class="card-upload-overlay" onclick="triggerProjectUpload(4)">
+                                <i data-lucide="edit-3"></i>
+                                <span>Change Image</span>
+                            </div>
+                            <input type="file" id="project-upload-4" accept="image/*" class="hidden-file-input" onchange="handleProjectUpload(event, 4)">
+                        </div>
+                        <div class="project-body">
+                            <h4 class="project-title">NCET_WEB_RAG</h4>
+                            <p class="project-desc">AI-powered web retrieval system. Scrapes search coordinates dynamically, utilizing LLMs to formulate responses backed by citations.</p>
+                            <div class="project-tags">
+                                <span class="tag">Scraping</span>
+                                <span class="tag">Web RAG</span>
+                                <span class="tag">Google API</span>
+                                <span class="tag">LangChain</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com" target="_blank" class="project-link-btn primary" aria-label="GitHub" title="View on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section id="education" class="education-section scroll-spy-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Foundation</span>
+                    <h2 class="section-title">Academic Journey</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!-- Timeline wrapper -->
+                <div class="timeline-container">
+                    <div class="timeline-line"></div>
+                    
+                    <!-- Education Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="glass-card timeline-card tilt-target">
+                            <span class="timeline-date">Pursuing</span>
+                            <h4 class="timeline-title">Master of Computer Applications (MCA)</h4>
+                            <p class="timeline-sub">Nagarjuna College of Engineering and Technology</p>
+                            <p class="timeline-desc">Specializing in AI models, advanced database structures, software engineering workflows, and full-stack implementations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="glass-card timeline-card tilt-target">
+                            <span class="timeline-date">Graduated</span>
+                            <h4 class="timeline-title">Bachelor of Computer Applications (BCA)</h4>
+                            <p class="timeline-sub">Nagarjuna College of Management Studies</p>
+                            <p class="timeline-desc">Focused on algorithmic design, logic compilation, and database administration. Graduated with an outstanding CGPA of **8.9**.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="glass-card timeline-card tilt-target">
+                            <span class="timeline-date">Completed</span>
+                            <h4 class="timeline-title">Pre-University Course (PUC)</h4>
+                            <p class="timeline-sub">Science stream (PCMB)</p>
+                            <p class="timeline-desc">Acquired critical problem-solving habits in Mathematics and Physics, establishing robust analytical skills.</p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 4 -->
+                    <div class="timeline-item">
+                        <div class="timeline-marker">
+                            <div class="marker-dot"></div>
+                        </div>
+                        <div class="glass-card timeline-card tilt-target">
+                            <span class="timeline-date">Completed</span>
+                            <h4 class="timeline-title">Secondary School Leaving Certificate (SSLC)</h4>
+                            <p class="timeline-sub">General Academics</p>
+                            <p class="timeline-desc">Graduated with top grade standards, laying a competitive analytical core.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience" class="experience-section scroll-spy-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Real-World</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="experience-container">
+                    <div class="glass-card experience-card tilt-target">
+                        <div class="exp-header">
+                            <div class="company-brand">
+                                <i data-lucide="briefcase" class="accent-icon"></i>
+                                <div>
+                                    <h4 class="exp-company">SSN Info Tech Solutions</h4>
+                                    <p class="exp-role">GIS Analyst & Web Developer Intern</p>
+                                </div>
+                            </div>
+                            <span class="exp-duration">Internship</span>
+                        </div>
+                        
+                        <ul class="exp-bullet-list">
+                            <li>
+                                <i data-lucide="check-circle" class="list-bullet"></i>
+                                <span>Perform robust **GIS Map analysis** and geographic data vector parsing.</span>
+                            </li>
+                            <li>
+                                <i data-lucide="check-circle" class="list-bullet"></i>
+                                <span>Administered geographical database tables and aligned geo-spatial data indexes.</span>
+                            </li>
+                            <li>
+                                <i data-lucide="check-circle" class="list-bullet"></i>
+                                <span>Co-developed responsive Web tools, optimizing map coordinate layouts and data visualization tools.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ACHIEVEMENTS & CERTIFICATIONS -->
+        <section id="achievements" class="achievements-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Milestones</span>
+                    <h2 class="section-title">Achievements & Certifications</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="achievements-grid">
+                    
+                    <!-- Column 1: Achievements -->
+                    <div class="achieve-col">
+                        <h3 class="column-title"><i data-lucide="trophy"></i> Key Accomplishments</h3>
+                        
+                        <!-- Achieve 1 -->
+                        <div class="glass-card achievements-card tilt-target">
+                            <div class="card-icon-header sm">
+                                <i data-lucide="book-open"></i>
+                            </div>
+                            <h4 class="card-sub-title">College Magazine Publication</h4>
+                            <p>Author and researcher of an article published in the NCET official college magazine, discussing tech trends and computing futures.</p>
+                        </div>
+
+                        <!-- Achieve 2 -->
+                        <div class="glass-card achievements-card tilt-target">
+                            <div class="card-icon-header sm">
+                                <i data-lucide="award"></i>
+                            </div>
+                            <h4 class="card-sub-title">Fest Volunteer – IKYA 2026</h4>
+                            <p>Active student volunteer and coordinator at the prestigious IKYA 2026 inter-college festival organized by Nagarjuna College of Engineering and Technology.</p>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Certifications -->
+                    <div class="achieve-col">
+                        <h3 class="column-title"><i data-lucide="shield-check"></i> Verification Badges</h3>
+                        
+                        <!-- Certificate 1 -->
+                        <div class="glass-card cert-card tilt-target">
+                            <div class="cert-header">
+                                <h4 class="cert-title">PHP Introduction</h4>
+                                <span class="cert-vendor">Simplilearn</span>
+                            </div>
+                            <p class="cert-desc">Comprehensive certification validating core server-side PHP structure, databases, and variables handling.</p>
+                        </div>
+
+                        <!-- Certificate 2 -->
+                        <div class="glass-card cert-card tilt-target">
+                            <div class="cert-header">
+                                <h4 class="cert-title">Basics of C Programming</h4>
+                                <span class="cert-vendor">Sololearn</span>
+                            </div>
+                            <p class="cert-desc">Rigorous programming fundamentals including arrays, structs, pointers, and custom memory compilation logic.</p>
+                        </div>
+
+                        <!-- Certificate 3 -->
+                        <div class="glass-card cert-card tilt-target">
+                            <div class="cert-header">
+                                <h4 class="cert-title">Ethical Hacking & Penetration Testing</h4>
+                                <span class="cert-vendor">Udemy</span>
+                            </div>
+                            <p class="cert-desc">Explored network vector inspection, web vulnerabilities, defensive patching, and OWASP principles.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="contact-section scroll-spy-section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <span class="section-subtitle">Reach Out</span>
+                    <h2 class="section-title">Let's Connect</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    
+                    <!-- Left Column: Contact Cards -->
+                    <div class="contact-info-col">
+                        <div class="glass-card contact-info-card tilt-target">
+                            <div class="contact-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-lbl">Call Directly</span>
+                                <a href="tel:+917483481625" class="contact-val">+91 7483481625</a>
+                            </div>
+                        </div>
+                        <div class="glass-card contact-info-card tilt-target">
+                            <div class="contact-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-lbl">Send an Email</span>
+                                <a href="mailto:bhuvimanjunath055@gmail.com" class="contact-val">bhuvimanjunath055@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="glass-card contact-info-card tilt-target">
+                            <div class="contact-icon">
+                                <i data-lucide="map-pin"></i>
+                            </div>
+                            <div class="contact-card-content">
+                                <span class="contact-lbl">Location</span>
+                                <span class="contact-val">Bengaluru, Karnataka, India</span>
+                            </div>
+                        </div>
+
+                        <!-- Modern Circular Socials Bar Card -->
+                        <div class="glass-card contact-socials-card tilt-target">
+                            <span class="contact-lbl socials-title">Social Networks</span>
+                            <div class="contact-socials-row">
+                                <a href="https://www.linkedin.com/in/bhuvaneshwari-m-77b16b311" target="_blank" class="social-icon" aria-label="LinkedIn" title="Connect on LinkedIn">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                                </a>
+                                <a href="https://github.com/bhuvimanjunath055-rgb" target="_blank" class="social-icon" aria-label="GitHub" title="Explore code on GitHub">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                </a>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-container">
+        <div class="container">
+            <div class="footer-divider"></div>
+            <div class="footer-wrapper">
+                <div class="footer-left">
+                    <p class="copyright">&copy; 2026 Bhuvaneshwari M. All rights reserved.</p>
+                </div>
+                <div class="footer-right">
+                    <div class="footer-socials">
+                        <a href="https://www.linkedin.com/in/bhuvaneshwari-m-77b16b311" target="_blank" class="social-icon" aria-label="LinkedIn" title="Connect on LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://github.com/bhuvimanjunath055-rgb" target="_blank" class="social-icon" aria-label="GitHub" title="Explore code on GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Print/Resume Modal (Dynamic Printable Area) -->
+    <div class="resume-modal" id="resume-modal">
+        <div class="resume-modal-wrapper glass-card">
+            <div class="resume-modal-header">
+                <h3>Curriculum Vitae</h3>
+                <div class="resume-modal-actions">
+                    <button class="btn btn-primary sm" onclick="window.print()"><i data-lucide="printer"></i> Print / PDF</button>
+                    <button class="btn btn-secondary sm" id="close-resume-modal"><i data-lucide="x"></i> Close</button>
+                </div>
+            </div>
+            
+            <div class="resume-print-area" id="resume-print-content">
+                <div class="resume-print-header">
+                    <h2>Bhuvaneshwari M</h2>
+                    <p class="resume-print-subtitle">MCA Scholar | Software Developer | UI/UX Enthusiast</p>
+                    <div class="resume-print-contacts">
+
+                        <span><strong>Email:</strong> bhuvimanjunath055@gmail.com</span> | 
+                        <span><strong>Location:</strong> Bengaluru, India</span>
+                    </div>
+                </div>
+
+                <div class="resume-print-section">
+                    <h3 class="resume-print-sect-title">Professional Summary</h3>
+                    <p>Dynamic and results-driven MCA student with a stellar academic foundation (BCA CGPA 8.9) and hand-on developer experience in NLP pipelines, LangChain-based Document RAG models, Generative AI APIs, and interactive web software development. Committed to engineering premium responsive products combining UI/UX finesse and backend robustness.</p>
+                </div>
+
+                <div class="resume-print-section">
+                    <h3 class="resume-print-sect-title">Education</h3>
+                    <div class="resume-print-item">
+                        <div class="resume-print-item-header">
+                            <strong>Master of Computer Applications (MCA)</strong>
+                            <span>Pursuing</span>
+                        </div>
+                        <p class="resume-print-item-sub">Nagarjuna College of Engineering and Technology (Autonomous)</p>
+                    </div>
+                    <div class="resume-print-item">
+                        <div class="resume-print-item-header">
+                            <strong>Bachelor of Computer Applications (BCA) — CGPA: 8.9</strong>
+                            <span>2021 - 2024</span>
+                        </div>
+                        <p class="resume-print-item-sub">Nagarjuna College of Management Studies</p>
+                    </div>
+                </div>
+
+                <div class="resume-print-section">
+                    <h3 class="resume-print-sect-title">Professional Experience</h3>
+                    <div class="resume-print-item">
+                        <div class="resume-print-item-header">
+                            <strong>GIS Analyst & Web Developer Intern</strong>
+                            <span>SSN Info Tech Solutions</span>
+                        </div>
+                        <ul>
+                            <li>Conducted geographical data map parses and vector indexing workflows.</li>
+                            <li>Engineered responsive frontend modules optimizing database mappings.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="resume-print-section">
+                    <h3 class="resume-print-sect-title">Core Projects</h3>
+                    <div class="resume-print-item">
+                        <strong>Crop Guard – Smart Agricultural 3D Rover</strong>
+                        <p>3D Agricultural CAD Rover utilizing Tkinter grids and deep learning crop detection for autonomous crop scouting.</p>
+                    </div>
+                    <div class="resume-print-item">
+                        <strong>NCET_RAG_MODEL & NCET_WEB_RAG</strong>
+                        <p>LangChain and FAISS powered Retrieval-Augmented Generation models for secure PDF parsing and real-time citation-based web search responses.</p>
+                    </div>
+                    <div class="resume-print-item">
+                        <strong>NCET_AI_BOT_HF & NCET_GenAI_BOT</strong>
+                        <p>Streamlit integrations utilizing Hugging Face text summarizers and Groq LLaMA models for robust natural language content generation.</p>
+                    </div>
+                </div>
+
+                <div class="resume-print-section">
+                    <h3 class="resume-print-sect-title">Skills</h3>
+                    <p><strong>Technical:</strong> Python, LangChain, FAISS, Hugging Face, Groq API, Streamlit, Generative AI, RAG Architecture, HTML5, CSS3, PHP, QGIS</p>
+                    <p><strong>Soft:</strong> Technical Communication, Active Collaboration, Agility & Time Allocation</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="js/script.js"></script>
+    <script>
+        // Init Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
